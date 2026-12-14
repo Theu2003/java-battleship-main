@@ -57,7 +57,6 @@ public class Main
 
         final int limite = maxJogadas;
         SwingUtilities.invokeLater(() -> {
-            inicializaJogo();
             new TelaBatalha(limite).setVisible(true);
         });
     }

@@ -11,6 +11,6 @@ Projeto acadêmico de Batalha Naval desenvolvido em Java, com interface gráfica
 ## Como jogar
 
 - Clique em uma célula do tabuleiro do computador para atacar.
-- `X` indica um navio atingido; `·` indica um tiro na água.
+- `X` indica um navio atingido; `●` indica um tiro na água.
 - O computador responde automaticamente. O tabuleiro dele mantém escondidas as posições ainda não atacadas.
 - Ao terminar o limite de jogadas, vence quem tiver mais acertos. Use **Novo jogo** para iniciar outra partida.
