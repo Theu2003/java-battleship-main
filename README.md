@@ -4,7 +4,7 @@ Projeto acadêmico de Batalha Naval desenvolvido em Java, com interface gráfica
 
 ## Como executar
 
-1. Abra o projeto no IntelliJ IDEA e configure um JDK 25.
+1. Abra o projeto no IntelliJ IDEA e configure um JDK 17.
 2. Na classe `org.example.Main`, execute `main`.
 3. Para definir o limite de jogadas de cada jogador, informe um número inteiro de 1 a 100 em **Run > Edit Configurations > Program arguments**. Sem argumento, o limite é 10.
 
