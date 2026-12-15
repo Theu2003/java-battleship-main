@@ -1,10 +1,10 @@
 package org.example;
 
-/**
- * Controla as regras de uma partida entre dois jogadores.
- *
- * @author Mateus Martins, Victor Martins, Isly do Nascimento
- */
+/****************************
+ * Classe: Partida
+ * Descrição: Controla as regras e o andamento de uma partida entre dois jogadores.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class Partida {
     private final Jogador jogador1;
     private final Jogador jogador2;

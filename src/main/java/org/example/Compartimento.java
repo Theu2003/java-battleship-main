@@ -1,10 +1,10 @@
 package org.example;
 
 /****************************
- CompartimentoNavio.java
- Descriçao: Classe que representa uma das partes de um navio.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
- ******************************/
+ * Classe: Compartimento
+ * Descrição: Representa uma parte de um navio no tabuleiro.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class Compartimento {
     private Navio navio;
     private int id;

@@ -1,9 +1,9 @@
 package org.example;
 
 /****************************
- Tabuleiro.java
- Descriçao: Classe que representa o tabuleiro do jogo.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
+ * Classe: Tabuleiro
+ * Descrição: Representa o tabuleiro e sua matriz de compartimentos.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
  ****************************/
 public class Tabuleiro {
     private int nLinhas;

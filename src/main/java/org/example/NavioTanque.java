@@ -1,10 +1,10 @@
 package org.example;
 
 /****************************
- NavioTanque.java
- Descriçao: Classe que representa um navio do tipo navio-tanque.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
- ******************************/
+ * Classe: NavioTanque
+ * Descrição: Representa um navio do tipo navio-tanque.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class NavioTanque extends Navio {
     public NavioTanque(String nome, int tamanho) {
         super(nome, tamanho);

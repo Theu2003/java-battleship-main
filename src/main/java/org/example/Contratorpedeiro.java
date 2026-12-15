@@ -1,10 +1,10 @@
 package org.example;
 
 /****************************
- Contratorpedeiro.java
- Descriçao: Classe que representa um navio do tipo Contratorpedeiro.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
- ******************************/
+ * Classe: Contratorpedeiro
+ * Descrição: Representa um navio do tipo contratorpedeiro.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class Contratorpedeiro extends Navio {
     public Contratorpedeiro(String nome, int tamanho) {
         super(nome, tamanho);

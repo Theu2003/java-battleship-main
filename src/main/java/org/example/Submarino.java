@@ -1,10 +1,10 @@
 package org.example;
 
 /****************************
- Submarino.java
- Descriçao: Classe que representa um navio do tipo submarino.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
- ******************************/
+ * Classe: Submarino
+ * Descrição: Representa um navio do tipo submarino.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class Submarino extends Navio {
     public Submarino(String nome, int tamanho) {
         super(nome, tamanho);

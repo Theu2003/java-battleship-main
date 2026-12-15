@@ -1,16 +1,10 @@
 package org.example;
 
 /****************************
- Navio.java
- Descriçao: Classe com as caracteristicas dos navios usados no jogo.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
-
- Class fields:
- - nome: nome do navio
- - tamanho: tamanho do navio em número de compartimentos
- - simbolo: caracter usado para representar o navio quando tabuleiro é exibido no terminal
- - partes: vetor de compartimentos que formam o navio
- ******************************/
+ * Classe: Navio
+ * Descrição: Classe base que representa um navio e suas partes no jogo.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class Navio {
     private String nome;
     private int tamanho;

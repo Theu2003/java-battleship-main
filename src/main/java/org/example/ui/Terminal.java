@@ -4,11 +4,11 @@ import org.example.Compartimento;
 import org.example.Jogador;
 import org.example.Main;
 
-/**
- * Exibe o tabuleiro de um jogador no terminal.
- *
- * @author Mateus Martins, Victor Martins, Isly do Nascimento
- */
+/****************************
+ * Classe: Terminal
+ * Descrição: Exibe o tabuleiro de um jogador no terminal.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class Terminal {
     public static void mostraTabuleiro(Jogador jogador) {
         System.out.println("<<< BATALHA NAVAL >>>");

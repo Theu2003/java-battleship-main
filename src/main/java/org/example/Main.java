@@ -1,23 +1,13 @@
 package org.example;
 
+/****************************
+ * Classe: Main
+ * Descrição: Inicializa e configura o jogo Batalha Naval.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-/******************************************************************************
- Main.java
-
- Classe Principal do jogo Batalha Naval.
-
- @author Mateus Martins, Victor Martins, Isly do Nascimento
-
-
- Link com regras principais do jogo:
- https://pt.wikipedia.org/wiki/Batalha_naval_(jogo)
-
- Os tipos básicos de navios são: porta-aviões (cinco quadrados),
- navios-tanque (quatro quadrados),
- contratorpedeiros (três quadrados) e submarinos (dois quadrados).
- Vale notar que os quadrados que compõem um navio devem estar conectados e em fila reta.
- *******************************************************************************/
 import org.example.ui.TelaBatalha;
 
 import javax.swing.JOptionPane;

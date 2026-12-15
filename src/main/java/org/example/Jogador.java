@@ -1,9 +1,9 @@
 package org.example;
 
 /****************************
- Jogador.java
- Descriçao: Classe que representa um jogador do jogo.
- @author: Mateus Martins, Victor Martins, Isly do Nascimento
+ * Classe: Jogador
+ * Descrição: Representa um jogador, seu tabuleiro e seu desempenho na partida.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
  ****************************/
 public class Jogador {
     private String nickname;

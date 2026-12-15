@@ -18,11 +18,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-/**
- * Tela Swing da Batalha Naval; o layout visual é definido em TelaBatalha.form.
- *
- * @author Mateus Martins, Victor Martins, Isly do Nascimento
- */
+/****************************
+ * Classe: TelaBatalha
+ * Descrição: Exibe a interface Swing e recebe as jogadas da Batalha Naval.
+ * Autor(es): Mateus Martins, Victor Martins, Isly do Nascimento
+ ****************************/
 public class TelaBatalha extends JFrame {
     private JPanel pnlPrincipal;
     private JPanel pnlTabuleiros;
